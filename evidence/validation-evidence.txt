@@ -1,0 +1,14 @@
+TEST 1: NORMAL INPUT
+Expected: 24 valid records
+Observed: 24 records
+Result: PASS
+
+TEST 2: EMPTY INPUT
+Expected: 0 records
+Observed: 0
+Result: PASS
+
+TEST 3: CONSTRAINT VIOLATION
+Expected: Invalid severity rejected
+Observed: Invalid severity detected
+Result: PASS

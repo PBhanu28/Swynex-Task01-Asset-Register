@@ -1,0 +1,4 @@
+Test_ID,Test_Case,Expected_Result,Observed_Result,Status
+T01,Normal Input,24 records should load,24 records loaded,PASS
+T02,Empty Input,0 records should be present,0 records in empty test DataFrame,PASS
+T03,Invalid Severity,Invalid severity should be detected,critical detected as invalid,PASS

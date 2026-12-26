@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records loaded,24 records loaded,PASS,evidence/validation-evidence.txt
+T02,Missing or empty input,0 records,0 records in empty DataFrame,PASS,evidence/validation-evidence.txt
+T03,Constraint violation,Invalid severity detected,critical detected as invalid,PASS,evidence/validation-evidence.txt

@@ -1,0 +1,25 @@
+SWYNEX TECHNOLOGIES - TASK 01
+PROJECT: INVENTORY LAB ASSETS
+
+WORKFLOW:
+
+1. Created project folders.
+2. Loaded practice-data.csv using Python Pandas.
+3. Checked 24 records and 6 columns.
+4. Identified 3 unique lab assets.
+5. Checked missing values and duplicate event IDs.
+6. Created asset-register.csv.
+7. Executed normal input validation.
+8. Executed empty input validation.
+9. Tested invalid severity detection.
+10. Created README and validation evidence.
+11. Created ZIP submission archive.
+
+TOOLS:
+Kali Linux
+Python 3
+Pandas
+
+LIMITATION:
+Owner details and official data dictionary
+must be verified against original supplied files.

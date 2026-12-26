@@ -1,0 +1,4 @@
+asset,record_count,services,owner,source,notes
+LAB-01,8,"Consultation, Installation",Not supplied,practice-data.csv,Fictional lab asset; owner details not provided
+LAB-02,10,"Consultation, Installation, Repair",Not supplied,practice-data.csv,Fictional lab asset; owner details not provided
+LAB-03,6,"Installation, Repair",Not supplied,practice-data.csv,Fictional lab asset; owner details not provided
